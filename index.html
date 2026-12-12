@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Energia solar residencial | Ravena Solar</title>
+  <meta name="description" content="Para contas de luz acima de R$ 450/mês: redução de 75% a 90%, retorno em 3 a 4 anos. 412 sistemas instalados, equipe própria. Peça sua simulação pelo WhatsApp.">
+  <link rel="preload" href="assets/fonts/lexend-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="assets/favicon.ico" sizes="48x48">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#123A55">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="capitulos">
+
+<!-- Ícones (traço no estilo Tabler Icons, MIT) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9l-5.05.9"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M5 12H3l9-9 9 9h-2"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/><path d="M9 21v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></symbol>
+    <symbol id="i-clip" viewBox="0 0 24 24"><path d="M15 7l-6.5 6.5a1.5 1.5 0 0 0 3 3L18 10a3 3 0 0 0-6-6l-6.5 6.5a4.5 4.5 0 0 0 9 9L21 13"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3a12 12 0 0 0 8.5 3A12 12 0 0 1 12 21 12 12 0 0 1 3.5 6 12 12 0 0 0 12 3"/><path d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></symbol>
+  </defs>
+</svg>
+
+<header class="topo">
+  <div class="topo__in">
+    <a href="#" class="topo__logo"><img src="assets/logo.svg" alt="Ravena Solar" width="180" height="48"></a>
+    <a href="#simulacao" class="btn btn--acao btn--compacto">Pedir simulação</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- 1. Isso é para mim? Promessa com o corte de R$ 450 e o caso real; formulário já aberto. -->
+  <section class="hero" data-cap="pra-mim" aria-labelledby="t-hero">
+    <div class="hero__palco">
+    <picture class="hero__foto">
+      <source type="image/webp" srcset="assets/hero-1200.webp 1200w, assets/hero-1920.webp 1920w, assets/hero-2560.webp 2560w" sizes="(min-width: 60rem) 95vw, calc(100vw - 2rem)">
+      <img src="assets/hero-image.jpg" alt="Telhado de uma casa com painéis solares instalados" width="2560" height="1439" fetchpriority="high">
+    </picture>
+    <div class="wrap hero__grid">
+      <div class="hero__texto">
+        <h1 id="t-hero">Conta de luz acima de R$&nbsp;450? Ela pode cair <span class="destaque-num">de 75% a 90%.</span></h1>
+        <p class="hero__sub">Em Sorocaba, uma conta de <strong>R$ 780</strong> passou a <strong>R$ 118 por mês</strong>, na média dos 12 meses depois da instalação. Atendemos Sorocaba, Votorantim, Itu e Salto, com equipe própria.</p>
+        <p class="hero__filtro">Com conta abaixo de R$ 450 por mês, o sistema não compensa, e a gente mesmo desaconselha.</p>
+        <ul class="hero__prova">
+          <li><strong>412</strong> sistemas residenciais instalados</li>
+          <li><strong>4,8</strong> no Google, 137 avaliações</li>
+          <li><strong>6 anos</strong> de empresa</li>
+        </ul>
+      </div>
+
+      <div class="hero__form" id="simulacao">
+        <form class="sim" data-passos="2" novalidate>
+          <h2 class="sim__titulo" tabindex="-1">Peça sua simulação</h2>
+
+          <fieldset class="sim__passo" data-passo="1">
+            <legend class="vh">Passo 1 de 2: valor da conta</legend>
+            <label class="campo">
+              <span class="campo__rotulo">Quanto vem sua conta de luz por mês, em média?</span>
+              <span class="campo__dica">Compensa a partir de R$ 450 por mês.</span>
+              <span class="campo__moeda">
+                <span aria-hidden="true">R$</span>
+                <input name="valor" type="text" inputmode="decimal" autocomplete="off" required aria-describedby="erro-valor-1 resp-valor-1">
+              </span>
+              <span class="campo__erro" id="erro-valor-1" hidden></span>
+            </label>
+
+            <div class="resposta" id="resp-valor-1" aria-live="polite" hidden></div>
+
+            <button type="button" class="btn btn--acao btn--largo" data-acao="continuar">Continuar</button>
+          </fieldset>
+
+          <fieldset class="sim__passo" data-passo="2" hidden>
+            <legend class="vh">Passo 2 de 2: seus dados</legend>
+            <p class="sim__voltar">Conta média: <strong data-eco-valor></strong> <button type="button" class="link" data-acao="voltar">alterar</button></p>
+            <label class="campo">
+              <span class="campo__rotulo">Seu nome</span>
+              <input name="nome" type="text" autocomplete="name" required>
+              <span class="campo__erro" hidden></span>
+            </label>
+            <label class="campo">
+              <span class="campo__rotulo">WhatsApp com DDD</span>
+              <input name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(15) 99999-9999" required>
+              <span class="campo__erro" hidden></span>
+            </label>
+            <label class="campo">
+              <span class="campo__rotulo">Cidade</span>
+              <select name="cidade" required>
+                <option value="">Escolha</option>
+                <option>Sorocaba</option>
+                <option>Votorantim</option>
+                <option>Itu</option>
+                <option>Salto</option>
+                <option value="Outra">Outra cidade</option>
+              </select>
+              <span class="campo__dica" data-aviso-cidade hidden>Atendemos Sorocaba, Votorantim, Itu e Salto, na área da CPFL. Se você mora em outra cidade, pode enviar: a gente responde se consegue atender.</span>
+              <span class="campo__erro" hidden></span>
+            </label>
+            <div class="anexo">
+              <span class="campo__rotulo">Foto ou PDF da conta <span class="opcional">(opcional)</span></span>
+              <span class="campo__dica">Ajuda a simulação a sair mais precisa. Se não tiver agora, pode enviar sem.</span>
+              <label class="anexo__btn">
+                <svg class="ic" aria-hidden="true"><use href="#i-clip"/></svg>
+                <span data-anexo-txt>Anexar foto ou PDF</span>
+                <input name="conta" type="file" accept="image/*,application/pdf" class="vh">
+              </label>
+              <button type="button" class="link" data-acao="remover-anexo" hidden>remover anexo</button>
+            </div>
+            <button type="submit" class="btn btn--acao btn--largo">Pedir simulação</button>
+            <p class="garantia-envio">Resposta por WhatsApp no mesmo dia útil. Visita técnica sem custo e sem compromisso.</p>
+            <p class="campo__erro campo__erro--envio" role="alert" hidden></p>
+          </fieldset>
+        </form>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- 2. Funciona de verdade? -->
+  <section class="secao secao--coberta" id="caso" data-cap="pra-mim" data-cont aria-labelledby="t-caso">
+    <div class="wrap">
+      <h2 id="t-caso" class="titulo">Funciona de verdade? Veja a conta de uma casa em Sorocaba.</h2>
+      <div class="caso">
+        <div class="caso__contas">
+          <article class="conta conta--antes">
+            <h3 class="conta__rotulo">Antes do sistema</h3>
+            <p class="conta__valor">R$ 780<span>/mês</span></p>
+          </article>
+          <div class="caso__seta" aria-hidden="true">
+            <svg viewBox="0 0 48 24"><path d="M2 12h40M34 4l8 8-8 8"/></svg>
+          </div>
+          <article class="conta conta--depois">
+            <h3 class="conta__rotulo">Média nos 12 meses seguintes</h3>
+            <p class="conta__valor">R$ 118<span>/mês</span></p>
+          </article>
+        </div>
+        <dl class="caso__ficha">
+          <div><dt>Cidade</dt><dd>Sorocaba</dd></div>
+          <div><dt>Sistema</dt><dd>6,4 kWp</dd></div>
+          <div><dt>Instalado em</dt><dd>março de 2025</dd></div>
+        </dl>
+        <!-- Conferir antes de publicar: deve ser a foto real da casa deste caso, em Sorocaba. -->
+        <figure class="foto foto--larga">
+          <picture>
+            <source type="image/webp" srcset="assets/casa-sorocaba-800.webp 800w, assets/casa-sorocaba-1200.webp 1200w, assets/casa-sorocaba-1448.webp 1448w" sizes="(min-width: 72rem) 72rem, calc(100vw - 2.5rem)">
+            <img src="assets/casa-sorocaba-1200.jpg" srcset="assets/casa-sorocaba-800.jpg 800w, assets/casa-sorocaba-1200.jpg 1200w, assets/casa-sorocaba-1448.jpg 1448w" sizes="(min-width: 72rem) 72rem, calc(100vw - 2.5rem)" width="1448" height="1086" loading="lazy" decoding="async" alt="Casa de dois andares com telhado de telha de barro e duas fileiras de painéis solares.">
+          </picture>
+        </figure>
+        <p class="nota">A conta não zera: a taxa mínima e o custo do fio continuam sendo cobrados pela CPFL. Por isso falamos em redução de 75% a 90%.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Objeção 1 -->
+  <section class="secao secao--navy secao--cobre" data-cap="confianca" aria-labelledby="t-sumir">
+    <div class="wrap">
+      <h2 id="t-sumir" class="titulo">“Vocês vão sumir daqui a dois anos?”</h2>
+      <p class="lead">A pergunta é justa: empresas da região já fecharam e deixaram obra pela metade. Estes são os fatos que você pode conferir.</p>
+      <ul class="fatos">
+        <li><strong>6 anos</strong><span>de empresa.</span></li>
+        <li><strong>412</strong><span>sistemas residenciais instalados.</span></li>
+        <li><strong>Equipe própria</strong><span>com carteira assinada. A instalação não é terceirizada.</span></li>
+        <li><strong>Assistência técnica</strong><span>autorizada da marca do inversor.</span></li>
+        <li><strong>1º ano acompanhado</strong><span>Acompanhamos a produção do seu sistema e ligamos para você se ela cair fora do previsto.</span></li>
+      </ul>
+      <div class="fotos">
+        <figure class="foto foto--img foto--equipe">
+          <picture>
+            <source type="image/webp" srcset="assets/equipe-telhado-600.webp 600w, assets/equipe-telhado-1000.webp 1000w, assets/equipe-telhado-1448.webp 1448w" sizes="(min-width: 40rem) 36rem, calc(100vw - 2.5rem)">
+            <img src="assets/equipe-telhado-1000.jpg" srcset="assets/equipe-telhado-600.jpg 600w, assets/equipe-telhado-1000.jpg 1000w, assets/equipe-telhado-1448.jpg 1448w" sizes="(min-width: 40rem) 36rem, calc(100vw - 2.5rem)" width="1448" height="1086" loading="lazy" decoding="async" alt="Dois instaladores de uniforme, capacete e cinto de segurança fixando um painel solar em telhado de telha de barro.">
+          </picture>
+        </figure>
+        <figure class="foto foto--img">
+          <picture>
+            <source type="image/webp" srcset="assets/inversor-600.webp 600w, assets/inversor-1000.webp 1000w, assets/inversor-1448.webp 1448w" sizes="(min-width: 40rem) 36rem, calc(100vw - 2.5rem)">
+            <img src="assets/inversor-1000.jpg" srcset="assets/inversor-600.jpg 600w, assets/inversor-1000.jpg 1000w, assets/inversor-1448.jpg 1448w" sizes="(min-width: 40rem) 36rem, calc(100vw - 2.5rem)" width="1448" height="1086" loading="lazy" decoding="async" alt="Inversor solar instalado na parede, com eletrodutos organizados e quadro de proteção ao lado.">
+          </picture>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Depoimentos -->
+  <section class="secao" data-cap="confianca" data-cont aria-labelledby="t-depo">
+    <div class="wrap">
+      <h2 id="t-depo" class="titulo">Quem já instalou na região conta como foi.</h2>
+      <p class="lead nota-google"><strong>4,8 no Google</strong>, com 137 avaliações de clientes.</p>
+      <div class="videos">
+        <figure class="video">
+          <!-- Conferir antes de publicar: a capa deve ser um quadro do vídeo real deste cliente. -->
+          <div class="video__capa">
+          <picture>
+            <source type="image/webp" srcset="assets/depoimento-votorantim-800.webp 800w, assets/depoimento-votorantim-1200.webp 1200w, assets/depoimento-votorantim-1672.webp 1672w" sizes="(min-width: 48rem) 24rem, calc(100vw - 2.5rem)">
+            <img src="assets/depoimento-votorantim-1200.jpg" srcset="assets/depoimento-votorantim-800.jpg 800w, assets/depoimento-votorantim-1200.jpg 1200w, assets/depoimento-votorantim-1672.jpg 1672w" sizes="(min-width: 48rem) 24rem, calc(100vw - 2.5rem)" width="1672" height="941" loading="lazy" decoding="async" alt="Cliente de Votorantim dando depoimento na varanda de casa, com painéis solares no telhado ao fundo.">
+          </picture>
+            <span class="video__selo"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>vídeo em breve</span>
+          </div>
+          <figcaption><strong>Votorantim</strong> · cliente Ravena</figcaption>
+        </figure>
+        <figure class="video">
+          <!-- Conferir antes de publicar: a capa deve ser um quadro do vídeo real deste cliente. -->
+          <div class="video__capa">
+          <picture>
+            <source type="image/webp" srcset="assets/depoimento-itu-800.webp 800w, assets/depoimento-itu-1200.webp 1200w, assets/depoimento-itu-1672.webp 1672w" sizes="(min-width: 48rem) 24rem, calc(100vw - 2.5rem)">
+            <img src="assets/depoimento-itu-1200.jpg" srcset="assets/depoimento-itu-800.jpg 800w, assets/depoimento-itu-1200.jpg 1200w, assets/depoimento-itu-1672.jpg 1672w" sizes="(min-width: 48rem) 24rem, calc(100vw - 2.5rem)" width="1672" height="941" loading="lazy" decoding="async" alt="Cliente de Itu dando depoimento no quintal de casa, com painéis solares no telhado ao fundo.">
+          </picture>
+            <span class="video__selo"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>vídeo em breve</span>
+          </div>
+          <figcaption><strong>Itu</strong> · cliente Ravena</figcaption>
+        </figure>
+        <figure class="video">
+          <!-- Conferir antes de publicar: a capa deve ser um quadro do vídeo real deste cliente. -->
+          <div class="video__capa">
+          <picture>
+            <source type="image/webp" srcset="assets/depoimento-casal-800.webp 800w, assets/depoimento-casal-1200.webp 1200w, assets/depoimento-casal-1672.webp 1672w" sizes="(min-width: 48rem) 24rem, calc(100vw - 2.5rem)">
+            <img src="assets/depoimento-casal-1200.jpg" srcset="assets/depoimento-casal-800.jpg 800w, assets/depoimento-casal-1200.jpg 1200w, assets/depoimento-casal-1672.jpg 1672w" sizes="(min-width: 48rem) 24rem, calc(100vw - 2.5rem)" width="1672" height="941" loading="lazy" decoding="async" alt="Casal de clientes dando depoimento no sofá de casa.">
+          </picture>
+            <span class="video__selo"><svg class="ic" aria-hidden="true"><use href="#i-play"/></svg>vídeo em breve</span>
+          </div>
+          <figcaption><strong>Itu</strong> · cliente Ravena</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Objeção 2 -->
+  <section class="secao secao--clara" data-cap="confianca" data-cont aria-labelledby="t-telhado">
+    <div class="wrap duas">
+      <div>
+        <h2 id="t-telhado" class="titulo">“Vai estragar meu telhado?”</h2>
+        <p class="lead">Esse é o medo de quem tem telha de barro, e por isso a garantia cobre exatamente ele.</p>
+        <ul class="lista-check">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><span><strong>5 anos de garantia da instalação, incluindo infiltração causada pela obra.</strong></span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg><span>Antes de qualquer proposta, a visita técnica mede o seu telhado.</span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>A instalação leva 2 dias e é feita pela nossa equipe própria.</span></li>
+        </ul>
+      </div>
+      <figure class="telhado">
+        <picture>
+          <source type="image/webp" srcset="assets/painel-telhado-800.webp 800w, assets/painel-telhado-1200.webp 1200w, assets/painel-telhado-1672.webp 1672w" sizes="(min-width: 60rem) 34rem, calc(100vw - 2.5rem)">
+          <img src="assets/painel-telhado-1200.jpg" srcset="assets/painel-telhado-800.jpg 800w, assets/painel-telhado-1200.jpg 1200w, assets/painel-telhado-1672.jpg 1672w" sizes="(min-width: 60rem) 34rem, calc(100vw - 2.5rem)" width="1672" height="941" loading="lazy" decoding="async" alt="Instalação da Ravena: painéis solares sobre telhado de telha de barro, fixados por suportes de alumínio.">
+        </picture>
+        <figcaption>Obra da Ravena em telhado de telha de barro. O detalhe da fixação na sua casa é definido na visita técnica.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 6. Objeção 3 -->
+  <section class="secao" data-cap="quanto" aria-labelledby="t-lei">
+    <div class="wrap estreito">
+      <h2 id="t-lei" class="titulo">“Taxaram o sol. Ainda vale a pena?”</h2>
+      <p class="lead">Vale, mas o cálculo mudou.</p>
+      <div class="lei">
+        <p>A <strong>Lei 14.300</strong> criou uma cobrança sobre a energia que o seu sistema manda para a rede da CPFL, e essa cobrança aumenta ano a ano. Por isso a conta não zera.</p>
+        <p>Mesmo com ela, a conta cai de <strong>75% a 90%</strong> e o investimento volta em <strong>3 a 4 anos</strong>. Na proposta, você vê o cálculo feito para a sua casa.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Oferta -->
+  <section class="secao" data-cap="quanto" data-cont aria-labelledby="t-oferta">
+    <div class="wrap">
+      <h2 id="t-oferta" class="titulo">Quanto custa e quanto demora</h2>
+      <div class="tabela-wrap">
+        <table class="oferta">
+          <caption class="vh">Resumo da oferta</caption>
+          <tbody>
+            <tr><th scope="row">Sistema</th><td>Fotovoltaico residencial, conectado à rede</td></tr>
+            <tr><th scope="row">Tamanho típico</th><td><span class="num">5 a 8 kWp</span>, de 12 a 20 painéis</td></tr>
+            <tr><th scope="row">Investimento</th><td><span class="num">R$ 14 mil a R$ 19 mil</span></td></tr>
+            <tr class="destaque"><th scope="row">Redução da conta</th><td><span class="num">75% a 90%</span><small>A conta não zera: sempre ficam a taxa mínima e o custo do fio.</small></td></tr>
+            <tr class="destaque"><th scope="row">Retorno</th><td><span class="num">3 a 4 anos</span><small>O sistema dura mais de 25 anos.</small></td></tr>
+            <tr><th scope="row">Prazo</th><td><span class="num">45 a 60 dias</span> da assinatura até o sistema ligado<small>A instalação leva 2 dias. O resto é projeto e homologação na CPFL, etapa que não depende da Ravena.</small></td></tr>
+            <tr><th scope="row">Garantias</th><td>Painel: <span class="num">25 anos</span> de performance<br>Inversor: <span class="num">10 anos</span><br>Instalação: <span class="num">5 anos</span>, incluindo infiltração</td></tr>
+            <tr><th scope="row">Financiamento</th><td>2 bancos parceiros, entrada zero possível<small>Na maioria dos casos, a parcela fica próxima do valor atual da sua conta de luz.</small></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Como funciona -->
+  <section class="secao" data-cap="quanto" data-cont aria-labelledby="t-como">
+    <div class="wrap como">
+      <div class="como__lado">
+        <h2 id="t-como" class="titulo">Como funciona, do primeiro contato ao sistema ligado</h2>
+        <p class="lead">A visita técnica é sem custo e sem compromisso: você só decide depois de ver a proposta.</p>
+        <ol class="fases" aria-hidden="true">
+          <li data-fase="1"><span class="fases__n">1</span><span><strong>Antes de decidir</strong>Simulação, visita e proposta</span></li>
+          <li data-fase="2"><span class="fases__n">2</span><span><strong>Depois de assinar</strong>45 a 60 dias até o sistema ligado</span></li>
+          <li data-fase="3"><span class="fases__n">3</span><span><strong>Sistema ligado</strong>Acompanhamento no 1º ano</span></li>
+        </ol>
+      </div>
+
+      <div class="como__etapas">
+        <div class="fase" data-fase="1">
+          <h3 class="fase__titulo">Antes de decidir</h3>
+          <ol class="etapas" start="1">
+            <li class="etapa"><span class="etapa__n">1</span><div><h4>Simulação pelo WhatsApp</h4><p>Resposta no mesmo dia útil.</p></div></li>
+            <li class="etapa"><span class="etapa__n">2</span><div><h4>Visita técnica</h4><p>Medimos o seu telhado.</p></div></li>
+            <li class="etapa"><span class="etapa__n">3</span><div><h4>Proposta</h4><p>Com 3 tamanhos de sistema para você escolher.</p></div></li>
+          </ol>
+        </div>
+
+        <div class="fase" data-fase="2">
+          <h3 class="fase__titulo">Depois de assinar</h3>
+          <p class="fase__prazo">45 a 60 dias até o sistema ligado.</p>
+          <ol class="etapas" start="4">
+            <li class="etapa"><span class="etapa__n">4</span><div><h4>Projeto e homologação na CPFL</h4><p>A maior parte do prazo. A homologação é feita pela CPFL.</p></div></li>
+            <li class="etapa"><span class="etapa__n">5</span><div><h4>Instalação em 2 dias</h4><p>Pela nossa equipe própria, com carteira assinada.</p></div></li>
+            <li class="etapa"><span class="etapa__n">6</span><div><h4>Vistoria e ligação</h4></div></li>
+          </ol>
+        </div>
+
+        <div class="fase" data-fase="3">
+          <h3 class="fase__titulo">Sistema ligado</h3>
+          <ol class="etapas" start="7">
+            <li class="etapa"><span class="etapa__n">7</span><div><h4>Acompanhamento no 1º ano</h4><p>Acompanhamos a produção. Se ela cair fora do previsto, ligamos para você.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Objeções 4 a 6 -->
+  <section class="secao" id="duvidas" data-cap="quanto" data-cont aria-labelledby="t-duvidas">
+    <div class="wrap estreito faq">
+      <h2 id="t-duvidas" class="titulo">Outras dúvidas que sempre aparecem</h2>
+      <div class="faq__lista">
+        <details class="faq__item" name="faq">
+          <summary>E se eu mudar de casa?</summary>
+          <div class="faq__resposta">
+            <p>O sistema valoriza o imóvel e pode ser transferido.</p>
+          </div>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary>E em dia nublado ou à noite?</summary>
+          <div class="faq__resposta">
+            <p>Com nuvem, o sistema produz menos; à noite, não produz. O que reduz a sua conta é o crédito acumulado ao longo do mês.</p>
+          </div>
+        </details>
+        <details class="faq__item" name="faq">
+          <summary>Preciso de bateria?</summary>
+          <div class="faq__resposta">
+            <p>Para casa ligada na rede, não. A Ravena não vende bateria.</p>
+          </div>
+        </details>
+      </div>
+      <div class="faq__compartilhar">
+        <button type="button" class="btn btn--secundario" data-acao="compartilhar">
+          <svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+          Mandar este resumo pelo WhatsApp
+        </button>
+        <p class="nota nota--curta">Para mostrar a quem decide com você. Você escolhe o contato.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. Formulário final -->
+  <section class="secao secao--navy final" id="simulacao-final" data-cap="pedido" aria-labelledby="t-final">
+    <div class="wrap duas duas--topo">
+      <div>
+        <h2 id="t-final" class="titulo">Peça sua simulação. Você não assume compromisso nenhum.</h2>
+        <ul class="depois">
+          <li><svg class="ic" aria-hidden="true"><use href="#i-whatsapp"/></svg><span><strong>Resposta por WhatsApp no mesmo dia útil.</strong></span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-home"/></svg><span><strong>Visita técnica ao telhado sem custo e sem compromisso.</strong></span></li>
+          <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><span>Compensa para contas a partir de R$ 450 por mês. Abaixo disso, a gente mesmo desaconselha.</span></li>
+        </ul>
+      </div>
+      <form class="sim sim--cartao" data-passos="1" novalidate>
+        <label class="campo">
+          <span class="campo__rotulo">Valor médio da conta de luz</span>
+          <span class="campo__dica" id="dica-valor-2">Compensa a partir de R$ 450 por mês.</span>
+          <span class="campo__moeda">
+            <span aria-hidden="true">R$</span>
+            <input name="valor" type="text" inputmode="decimal" autocomplete="off" required aria-describedby="erro-valor-2 resp-valor-2">
+          </span>
+          <span class="campo__erro" id="erro-valor-2" hidden></span>
+        </label>
+        <div class="resposta" id="resp-valor-2" aria-live="polite" hidden></div>
+        <label class="campo">
+          <span class="campo__rotulo">Seu nome</span>
+          <input name="nome" type="text" autocomplete="name" required>
+          <span class="campo__erro" hidden></span>
+        </label>
+        <label class="campo">
+          <span class="campo__rotulo">WhatsApp com DDD</span>
+          <input name="whatsapp" type="tel" inputmode="tel" autocomplete="tel-national" placeholder="(15) 99999-9999" required>
+          <span class="campo__erro" hidden></span>
+        </label>
+        <label class="campo">
+          <span class="campo__rotulo">Cidade</span>
+          <select name="cidade" required>
+            <option value="">Escolha</option>
+            <option>Sorocaba</option>
+            <option>Votorantim</option>
+            <option>Itu</option>
+            <option>Salto</option>
+            <option value="Outra">Outra cidade</option>
+          </select>
+          <span class="campo__dica" data-aviso-cidade hidden>Atendemos Sorocaba, Votorantim, Itu e Salto, na área da CPFL. Se você mora em outra cidade, pode enviar: a gente responde se consegue atender.</span>
+          <span class="campo__erro" hidden></span>
+        </label>
+        <div class="anexo">
+          <span class="campo__rotulo">Foto ou PDF da conta <span class="opcional">(opcional)</span></span>
+          <span class="campo__dica">Ajuda a simulação a sair mais precisa. Se não tiver agora, pode enviar sem.</span>
+          <label class="anexo__btn">
+            <svg class="ic" aria-hidden="true"><use href="#i-clip"/></svg>
+            <span data-anexo-txt>Anexar foto ou PDF</span>
+            <input name="conta" type="file" accept="image/*,application/pdf" class="vh">
+          </label>
+          <button type="button" class="link" data-acao="remover-anexo" hidden>remover anexo</button>
+        </div>
+        <button type="submit" class="btn btn--acao btn--largo">Pedir simulação</button>
+        <p class="garantia-envio">Resposta por WhatsApp no mesmo dia útil. Visita técnica sem custo e sem compromisso.</p>
+        <p class="campo__erro campo__erro--envio" role="alert" hidden></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="wrap rodape__in">
+    <img src="assets/logo.svg" alt="Ravena Solar" width="150" height="40">
+    <p>Energia solar residencial em Sorocaba, Votorantim, Itu e Salto · Área da CPFL</p>
+  </div>
+</footer>
+
+<div class="barra-fixa" aria-hidden="false">
+  <a href="#simulacao" class="btn btn--acao btn--largo">Pedir simulação</a>
+</div>
+
+
+<script src="js/vendor/gsap.min.js" defer></script>
+<script src="js/vendor/ScrollTrigger.min.js" defer></script>
+<script src="js/motion.js" defer></script>
+<script src="js/main.js" defer></script>
+</body>
+</html>
